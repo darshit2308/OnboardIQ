@@ -8,3 +8,8 @@
 - **eval: final eval run on test tenants - committed numbers**: Final run after all fixes, numbers that go on the resume
 - **chore: clean up TODOs and dev artifacts**: Remove debug prints, leftover notebooks, temp files
 - **chore: tag v1.0.0 release - OnboardIQ complete**: Project is interview-ready
+
+## Day 29 — 2026-11-30
+- **eval: final eval run on test tenants - committed numbers**: Final run after all fixes, numbers that go on the resume
+- **chore: clean up TODOs and dev artifacts**: Remove debug prints, leftover notebooks, temp files
+- **chore: tag v1.0.0 release - OnboardIQ complete**: Project is interview-ready
